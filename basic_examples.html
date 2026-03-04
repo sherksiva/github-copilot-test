@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Basic HTML Examples</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            line-height: 1.6;
+        }
+        h1, h2 {
+            text-align: center;
+            background: #f4f4f4;
+            padding: 10px;
+            border-radius: 4px;
+        }
+        section {
+            margin-bottom: 30px;
+        }
+        a {
+            color: #0066cc;
+            text-decoration: none;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+        th, td {
+            padding: 8px;
+            text-align: left;
+        }
+        th {
+            background-color: #ddd;
+        }
+        #charts canvas {
+            max-width: 100%;
+        }
+        .main-header {
+            background-color: #333;
+            color: #fff;
+            padding: 20px 0;
+        }
+        .main-header h1 {
+            font-size: 2.5em;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.6);
+        }
+        .secondary-header {
+            background-color: #0066cc;
+            color: #fff;
+            padding: 10px 0;
+            margin-bottom: 20px;
+        }
+        .secondary-header h2 {
+            font-size: 1.8em;
+            text-shadow: 1px 1px 2px rgba(0,0,0,0.4);
+        }
+        /* simple animation examples */
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+        @keyframes slideDown {
+            from { transform: translateY(-20px); opacity: 0; }
+            to { transform: translateY(0); opacity: 1; }
+        }
+        header.main-header {
+            animation: fadeIn 1s ease-in;
+        }
+        header.secondary-header {
+            animation: slideDown 1s ease-out;
+        }
+        button {
+            transition: transform 0.2s;
+        }
+        button:hover {
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+<body>
+    <!-- page header -->
+    <!-- primary header -->
+    <header class="main-header">
+        <h1>Sample GitHub Co-pilot Usage</h1>
+    </header>
+
+    <!-- alternative styled header -->
+    <header class="secondary-header">
+        <h2>Different Design Header</h2>
+    </header>
+
+    <!-- Minimal HTML Document -->
+    <section id="minimal">
+        <h1>Minimal HTML Document</h1>
+        <p>Hello, world!</p>
+    </section>
+
+    <!-- Headings & Paragraphs -->
+    <section id="headings">
+        <h1>Main title</h1>
+        <h2>Subtitle</h2>
+        <p>This is a paragraph of text. You can <strong>bold</strong> or <em>italicize</em> words.</p>
+    </section>
+
+    <!-- Lists -->
+    <section id="lists">
+        <h2>Unordered List</h2>
+        <ul>
+            <li>Unordered list item</li>
+            <li>Another item</li>
+        </ul>
+
+        <h2>Ordered List</h2>
+        <ol>
+            <li>First numbered item</li>
+            <li>Second numbered item</li>
+        </ol>
+    </section>
+
+    <!-- Links & Images -->
+    <section id="links-images">
+        <h2>Links & Images</h2>
+        <a href="https://example.com">Visit example.com</a>
+        <br>
+        <img src="image.jpg" alt="A descriptive text" width="200">
+    </section>
+
+    <!-- Forms -->
+    <section id="forms">
+        <h2>Form Example</h2>
+        <form id="sampleForm" action="/submit" method="post">
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name">
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email">
+
+            <button type="submit">Send</button>
+        </form>
+    </section>
+
+    <!-- Table -->
+    <section id="table">
+        <h2>Table Example</h2>
+        <table border="1">
+            <thead>
+                <tr><th>Product</th><th>Price</th></tr>
+            </thead>
+            <tbody>
+                <tr><td>Widget</td><td>$9.99</td></tr>
+                <tr><td>Gadget</td><td>$12.49</td></tr>
+            </tbody>
+        </table>
+        <button id="alertButton">Click me for alert</button>
+    </section>
+
+    <section id="jquery-extras">
+        <h2>jQuery Extras</h2>
+        <button id="fadeBtn">Toggle Fade</button>
+        <div id="fadeBox" style="width:100px;height:100px;background:#ccc;margin:10px 0;">Fade me</div>
+
+        <button id="slideBtn">Slide Toggle</button>
+        <div id="slideBox" style="width:100px;height:100px;background:#cfc;margin:10px 0;">Slide me</div>
+
+        <button id="ajaxBtn">Load Data</button>
+        <pre id="ajaxResult" style="background:#f0f0f0;padding:10px;"></pre>
+    </section>
+
+    <section id="charts">
+        <h2>Charts (Chart.js)</h2>
+        <canvas id="barChart" width="400" height="200"></canvas>
+        <canvas id="lineChart" width="400" height="200" style="margin-top:20px;"></canvas>
+    </section>
+
+    <!-- include jQuery from CDN -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+    <!-- include Chart.js for visualizations -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <!-- include external script -->
+    <script src="basic_examples.js"></script>
+
+    <!-- footer -->
+    <footer style="text-align:center;margin-top:40px;padding-top:10px;border-top:1px solid #ccc;">
+        <p>View the source on <a href="https://github.com/sherksiva" target="_blank">GitHub</a></p>
+    </footer>
+</body>
+</html>
